@@ -42,7 +42,13 @@ team-harness/
 
 ## 쓰는 법
 
-1. 각자 쓰는 AI 도구에 이 플러그인을 설치한다. 설치 명령: 도구 확정 후 작성.
+1. 각자 쓰는 AI 도구에 이 플러그인을 설치한다. Claude Code에서는 다음 두 줄을 실행한다. 다른 도구의 설치 명령: 도구 확정 후 작성.
+
+   ```
+   /plugin marketplace add chong-myung/team-harness
+   /plugin install team-harness@team-harness
+   ```
+
 2. 프로젝트마다 한 번, 사람이 `/create-verification-skill`로 검증 스킬과 기능 맵을 만든다. 그 뒤로 AI는 바뀐 동작을 그 스킬로 앱에서 확인한다.
 3. 작업을 시작할 때 `/team-mode <목적과 완료 조건>`으로 시작한다. **team-mode** 스킬이 작업을 플레이북에 맞추고 필요한 스킬을 가리킨다.
 
