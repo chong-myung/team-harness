@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "team-harness",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "8명이 각자 AI 코딩 에이전트를 써도 결과물이 일관되게 나오게 하는 팀 하네스. 일하는 방식의 규칙, 플레이북, 원칙, 앱 검증, 검증 에이전트.",
   "author": {
     "name": "<팀 이름>"
